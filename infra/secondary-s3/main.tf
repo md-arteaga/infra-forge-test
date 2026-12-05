@@ -10,7 +10,7 @@ terraform {
 }
 
 variable "aws_account_id" {
-  description = "Approved 12-digit AWS Lab Account supplied by the authorized execution configuration."
+  description = "Approved 12-digit AWS Lab account supplied by the authorized execution configuration."
   type        = string
   nullable    = false
 
